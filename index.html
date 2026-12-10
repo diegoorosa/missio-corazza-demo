@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contabilidade Missio Corazza — Contabilidade em Palhoça/SC | Prévia de site</title>
+<meta name="description" content="Contabilidade em Palhoça/SC — organização fiscal e folha em dia para a sua empresa.">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+:root{--accent:#14532d;--accent-dark:#0f3d21;--accent-soft:#dcfce7;--wa:#1da851;--wa-dark:#157a3c;--bg:#f3f3f0;--surface:#fff;--surface-2:#ececea;--ink:#191b1e;--muted:#5a5e63;--line:#dddcd6;--dark:#141518;--dark-2:#1e2023;--star:#f5a800;--demo-bg:#ffd23e;--demo-ink:#221c00;--shadow:0 10px 30px rgba(20,21,24,.10);--radius:14px}
+@media(prefers-color-scheme:dark){:root{--bg:#101112;--surface:#1a1b1e;--surface-2:#232529;--ink:#f2f1ec;--muted:#a7abb2;--line:#303237;--shadow:0 10px 30px rgba(0,0,0,.45)}}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,'Segoe UI',Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.55;font-size:17px;padding-bottom:84px}
+@media(min-width:760px){body{padding-bottom:0}}
+img{max-width:100%;display:block}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin:0 auto}
+h1,h2,.cond{font-weight:800;letter-spacing:-.01em;text-transform:uppercase}
+h2{font-size:clamp(1.7rem,5vw,2.5rem);line-height:1.08;margin:0 0 .35em}
+.section{padding:52px 0}
+.section-head p{color:var(--muted);margin:0;max-width:58ch}
+.kicker{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:.8rem;letter-spacing:.12em;text-transform:uppercase;color:var(--accent)}
+.kicker::before{content:"";width:26px;height:3px;background:var(--accent);border-radius:2px}
+.previa{background:var(--demo-bg);color:var(--demo-ink);text-align:center;font-weight:700;font-size:.85rem;padding:.55rem 1rem;letter-spacing:.03em}
+.previa strong{text-transform:uppercase;letter-spacing:.08em}
+/* top bar */
+.topbar{position:sticky;top:0;z-index:50;background:var(--surface);border-bottom:1px solid var(--line)}
+.topbar .wrap{display:flex;align-items:center;gap:18px;padding-top:10px;padding-bottom:10px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.05rem;letter-spacing:-.01em;text-decoration:none;text-transform:uppercase;white-space:nowrap}
+.brand-logo{height:42px;width:auto;max-width:150px;object-fit:contain;background:#fff;border:1px solid var(--line);border-radius:10px;padding:3px 8px}
+.brand-mark{width:38px;height:38px;border-radius:10px;background:var(--accent);color:#fff;display:inline-flex;align-items:center;justify-content:center;font-size:1.15rem;flex:none}
+.topnav{display:flex;gap:20px;margin-left:auto;font-weight:600;font-size:.95rem}
+.topnav a{text-decoration:none;color:var(--muted)}
+.topnav a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--wa);color:#fff;font-weight:800;text-decoration:none;padding:.9rem 1.7rem;border-radius:999px;font-size:1.02rem;border:0;cursor:pointer;box-shadow:0 6px 18px rgba(29,168,81,.35)}
+.btn:hover{background:var(--wa-dark)}
+.btn.small{padding:.55rem 1.1rem;font-size:.92rem}
+.btn.ghost{background:transparent;color:var(--ink);border:2px solid var(--line);box-shadow:none}
+.btn.ghost:hover{border-color:var(--ink)}
+@media(max-width:860px){.topnav{display:none}}
+/* hero */
+.hero{background:radial-gradient(1000px 480px at 85% -10%,var(--accent-soft),transparent 60%),linear-gradient(180deg,var(--dark) 0%,var(--dark-2) 100%);color:#fff;padding:56px 0 64px}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+@media(max-width:860px){.hero .wrap{grid-template-columns:1fr;gap:28px}}
+.hero .tag{display:inline-block;background:var(--accent);color:#fff;font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;padding:.35rem .85rem;border-radius:999px;margin-bottom:1rem}
+.hero h1{font-size:clamp(2.5rem,7vw,4.2rem);line-height:.98;margin:0}
+.hero h1 span{color:var(--accent)}
+.hero .sub{color:#c7d2de;margin-top:.9rem;font-size:1.12rem;max-width:52ch}
+.hero-logo{margin-bottom:1.1rem}
+.hero-logo img{height:110px;width:auto;max-width:280px;object-fit:contain;background:#fff;border-radius:16px;padding:10px 16px;box-shadow:var(--shadow)}
+.hero .rating{margin-top:1.2rem;display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:1.05rem}
+.hero .rating .stars{color:var(--star);font-size:1.35rem;letter-spacing:.08em}
+.hero .rating strong{font-size:1.3rem}
+.hero .rating .sep{color:#7d8590}
+.hero-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:1.5rem}
+.hero-cta .btn.ghost{color:#fff;border-color:#4b5563}
+.hero-cta .btn.ghost:hover{border-color:#fff}
+.hero-meta{margin-top:1.3rem;color:#c7d2de;font-size:.98rem;display:flex;flex-wrap:wrap;gap:6px 18px}
+.hero-meta b{color:#fff}
+.status{display:inline-flex;align-items:center;gap:7px;font-weight:800;padding:.3rem .8rem;border-radius:999px;font-size:.88rem}
+.status::before{content:"";width:8px;height:8px;border-radius:50%;background:currentColor}
+.status.open{background:#dcfce7;color:#166534}
+.status.closed{background:#fee2e2;color:#991b1b}
+.hero-img{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);position:relative}
+.hero-img img{width:100%;height:100%;min-height:280px;object-fit:cover;aspect-ratio:4/3}
+.hero-img figcaption{position:absolute;left:0;right:0;bottom:0;padding:.6rem 1rem;background:linear-gradient(0deg,rgba(0,0,0,.65),transparent);color:#fff;font-size:.82rem}
+/* trust strip */
+.trust{background:var(--surface);border-bottom:1px solid var(--line)}
+.trust .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;padding-top:20px;padding-bottom:20px}
+@media(max-width:760px){.trust .wrap{grid-template-columns:repeat(2,1fr)}}
+.trust-item{display:flex;gap:11px;align-items:flex-start}
+.trust-item .ic{width:40px;height:40px;flex:none;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.trust-item .ic svg{width:21px;height:21px}
+.trust-item b{display:block;font-size:1.02rem;line-height:1.25}
+.trust-item span{color:var(--muted);font-size:.88rem;line-height:1.3;display:block}
+/* services */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:16px;margin-top:26px}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.35rem 1.3rem;box-shadow:var(--shadow)}
+.card .ic{width:46px;height:46px;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center;margin-bottom:.9rem}
+.card .ic svg{width:24px;height:24px}
+.card h3{font-size:1.12rem;margin-bottom:.35rem;text-transform:none;letter-spacing:0}
+.card p{color:var(--muted);font-size:.96rem}
+.card .cta-link{display:inline-block;margin-top:.7rem;font-weight:700;color:var(--accent);text-decoration:none;font-size:.95rem}
+.card.cta{background:var(--dark);color:#fff;border-color:var(--dark)}
+.card.cta p{color:#c7d2de}
+.card.cta h3{color:#fff}
+/* steps */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px;counter-reset:step}
+@media(max-width:760px){.steps{grid-template-columns:1fr}}
+.step{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.4rem;position:relative;box-shadow:var(--shadow)}
+.step .num{position:absolute;top:1.1rem;right:1.2rem;font-size:2.6rem;font-weight:800;color:var(--accent-soft);line-height:1}
+.step h3{font-size:1.12rem;margin-bottom:.35rem;text-transform:none;letter-spacing:0}
+.step p{color:var(--muted);font-size:.96rem}
+/* why */
+.why-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:26px}
+@media(max-width:760px){.why-grid{grid-template-columns:1fr}}
+.why-item{display:flex;gap:14px;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;box-shadow:var(--shadow)}
+.why-item .ic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--accent-soft);color:var(--accent);display:flex;align-items:center;justify-content:center}
+.why-item .ic svg{width:22px;height:22px}
+.why-item h3{font-size:1.08rem;margin-bottom:.25rem;text-transform:none;letter-spacing:0}
+.why-item p{color:var(--muted);font-size:.95rem}
+/* gallery */
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+@media(max-width:760px){.gallery{grid-template-columns:1fr}}
+.gallery figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);background:var(--surface)}
+.gallery img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.gallery figcaption{padding:.7rem 1rem;font-size:.9rem;color:var(--muted)}
+.note{color:var(--muted);font-size:.9rem;margin-top:14px}
+/* reviews */
+.reviews{background:var(--dark);color:#fff;border-radius:20px;padding:40px 32px;display:grid;grid-template-columns:auto 1fr auto;gap:28px;align-items:center}
+@media(max-width:760px){.reviews{grid-template-columns:1fr;text-align:center;gap:16px;padding:32px 22px}}
+.reviews .big{font-size:3.4rem;font-weight:800;line-height:1}
+.reviews .stars{color:var(--star);font-size:1.5rem;letter-spacing:.08em}
+.reviews p{color:#c7d2de;margin-top:.4rem}
+.reviews .btn{white-space:nowrap}
+/* info */
+.info{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:26px}
+@media(max-width:860px){.info{grid-template-columns:1fr}}
+.info .card p{margin:.3rem 0}
+.info .card strong{color:var(--ink)}
+a.maplink{color:var(--accent);font-weight:700;text-decoration:none}
+.hours{width:100%;border-collapse:collapse;margin-top:.4rem}
+.hours td{padding:.32rem 0;border-bottom:1px dashed var(--line);font-size:.96rem}
+.hours td:last-child{text-align:right;font-weight:700}
+/* cta band */
+.cta-band{background:var(--accent);color:#fff;border-radius:20px;padding:40px 32px;text-align:center;margin-top:52px}
+.cta-band h2{color:#fff}
+.cta-band p{color:rgba(255,255,255,.9);max-width:56ch;margin:0 auto 1.4rem}
+.cta-band .btn{background:#fff;color:#166534;box-shadow:none}
+.cta-band .btn:hover{background:#e8f5e9}
+/* footer */
+footer{background:var(--dark);color:#94a3b8;padding:44px 0 28px;font-size:.92rem}
+footer .cols{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:28px}
+@media(max-width:760px){footer .cols{grid-template-columns:1fr}}
+footer h4{color:#fff;font-size:1rem;margin-bottom:.6rem;text-transform:uppercase;letter-spacing:.06em}
+footer strong{color:#e2e8f0}
+footer p{margin:.3rem 0}
+footer .fine{border-top:1px solid #2b2f36;margin-top:28px;padding-top:18px;font-size:.85rem;color:#7d8590}
+/* sticky mobile bar */
+.sticky-wa{position:fixed;left:0;right:0;bottom:0;z-index:60;background:var(--surface);border-top:1px solid var(--line);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none}
+.sticky-wa .btn{width:100%}
+@media(max-width:760px){.sticky-wa{display:block}}
+
+.hero-art{border-radius:18px;overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.45);min-height:280px;background:linear-gradient(135deg,var(--accent),var(--accent-dark));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;color:#fff;text-align:center;padding:32px}
+.hero-art .mono{font-size:4rem;font-weight:800;line-height:1;letter-spacing:-.02em}
+.hero-art .art-ic{width:58px;height:58px;opacity:.95}
+.hero-art .art-ic svg{width:58px;height:58px}
+.hero-art p{font-size:1.02rem;opacity:.93;max-width:30ch;margin:0}
+.hero-art img.logo-art{max-width:240px;max-height:120px;width:auto;height:auto;object-fit:contain;background:#fff;border-radius:14px;padding:10px 16px}
+</style>
+</head>
+<body>
+<div class="previa"><strong>Prévia</strong> &bull; Este é um site demonstrativo, criado como modelo para a Contabilidade Missio Corazza conhecer o formato. Ainda não é o site oficial.</div>
+<header class="topbar"><div class="wrap">
+  <a class="brand" href="#top"><span class="brand-mark">MC</span><span>Contabilidade Missio Corazza</span></a>
+  <nav class="topnav"><a href="#servicos">Serviços</a><a href="#como-funciona">Como funciona</a><a href="#local">Localização</a></nav>
+  <a class="btn small" style="margin-left:auto" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">WhatsApp</a>
+</div></header>
+<section class="hero" id="top"><div class="wrap">
+  <div>
+    <span class="tag">Contabilidade &bull; Palhoça/SC</span>
+    <h1>MISSIO <span>CORAZZA</span></h1>
+    <p class="sub">Contabilidade e assessoria contábil em Palhoça — cuidando do contábil, do fiscal e da folha da sua empresa.</p>
+    <div class="hero-cta">
+      <a class="btn" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Chamar no WhatsApp</a>
+      <a class="btn ghost" href="#servicos">Ver serviços</a>
+    </div>
+    <div class="hero-meta"><span>Palhoça/SC</span><span><b>(48) 99662-7940</b></span></div>
+  </div>
+  <div class="hero-art"><div class="mono">MC</div><div class="art-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M8 18h.01M12 18h.01"/></svg></div><p>Contabilidade organizada para a sua empresa crescer.</p></div>
+</div></section>
+<div class="trust"><div class="wrap">
+  <div class="trust-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></div><div><b>Contabilidade completa</b><span>Contábil, fiscal e pessoal</span></div></div><div class="trust-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><div><b>Contábil, fiscal e trabalhista</b><span>Assessoria completa para a sua empresa</span></div></div><div class="trust-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><div><b>Horário comercial</b><span>Chama no WhatsApp para agendar</span></div></div><div class="trust-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><b>Palhoça/SC</b><span>R. José Paulo Esteves Avila, 1200</span></div></div>
+</div></div>
+<main class="wrap">
+  <section class="section" id="servicos">
+    <div class="section-head"><span class="kicker">Serviços</span><h2>O que a Contabilidade Missio Corazza faz</h2><p>Os principais serviços. Para saber valores e disponibilidade, chama no WhatsApp.</p></div>
+    <div class="grid"><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2" ry="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M8 10h.01M12 10h.01M16 10h.01M8 14h.01M12 14h.01M8 18h.01M12 18h.01"/></svg></div><h3>Contabilidade e Fiscal</h3><p>Escrituração contábil e fiscal em dia, com relatórios claros para decidir.</p><a class="cta-link" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><h3>Departamento Pessoal</h3><p>Admissões, férias, demissões e folha calculada com atenção.</p><a class="cta-link" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg></div><h3>Impostos e Declarações</h3><p>Cálculo e recolhimento de impostos e entrega das declarações.</p><a class="cta-link" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2" ry="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg></div><h3>Societário e Abertura</h3><p>Abertura, alterações e regularização da sua empresa.</p><a class="cta-link" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Consultar pelo WhatsApp &rarr;</a></div><div class="card cta"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></div><h3>Quer conversar com a gente?</h3><p>Chama no WhatsApp e fala direto com a Contabilidade Missio Corazza.</p><a class="btn small" style="margin-top:.9rem" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Chamar no WhatsApp</a></div></div>
+  </section>
+  <section class="section" id="como-funciona">
+    <div class="section-head"><span class="kicker">Como funciona</span><h2>Simples, do primeiro contato à entrega</h2></div>
+    <div class="steps"><div class="step"><span class="num">1</span><h3>Chama no WhatsApp</h3><p>Conta a situação da sua empresa pelo número (48) 99662-7940.</p></div><div class="step"><span class="num">2</span><h3>Recebe a orientação</h3><p>A equipe entende o seu caso e explica o que precisa ser feito.</p></div><div class="step"><span class="num">3</span><h3>Fica tudo em dia</h3><p>Contabilidade, fiscal e folha organizados, sem dor de cabeça.</p></div></div>
+  </section>
+  <section class="section">
+    <div class="section-head"><span class="kicker">Por que escolher</span><h2>Por que a Contabilidade Missio Corazza</h2></div>
+    <div class="why-grid"><div class="why-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg></div><div><h3>Atendimento direto</h3><p>Fala direto com o escritório, sem intermediários.</p></div></div><div class="why-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 6 13.5 15.5 8.5 10.5 1 18"/><polyline points="17 6 23 6 23 12"/></svg></div><div><h3>Contábil, fiscal e trabalhista</h3><p>Assessoria completa: contábil, fiscal, trabalhista e societário.</p></div></div><div class="why-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg></div><div><h3>Para pequenas empresas</h3><p>Atendimento voltado a empresas de pequeno porte.</p></div></div><div class="why-item"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><div><h3>Em Palhoça</h3><p>Escritório na R. José Paulo Esteves Avila, de fácil acesso.</p></div></div></div>
+  </section>
+  <section class="section" id="local">
+    <div class="section-head"><span class="kicker">Localização e horários</span><h2>Fala com a gente</h2></div>
+    <div class="info">
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div><h3>Endereço</h3><p>R. José Paulo Esteves Avila, 1200<br>Palhoça/SC</p><p><a class="maplink" href="https://www.google.com/maps/search/?api=1&query=-27.668514,-48.667261" target="_blank" rel="noopener">Como chegar &rarr;</a></p></div><div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div><h3>Horário</h3><p>Atendimento em horário comercial.</p><p>Chama no WhatsApp para confirmar o melhor horário.</p><p class="note">Confirme o melhor horário pelo WhatsApp.</p></div>
+      <div class="card"><div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div><h3>Contato</h3><p>WhatsApp: <strong>(48) 99662-7940</strong></p><p>Telefone: <strong>(48) 99973-3911</strong></p><p><a href="mailto:v.corazza41@gmail.com">v.corazza41@gmail.com</a></p><p>Facebook: <strong>Contabilidade Missio Corazza</strong></p><p><a class="btn small" style="margin-top:.6rem" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Chamar no WhatsApp</a></p></div>
+    </div>
+    <div class="cta-band"><h2>Sua empresa com a contabilidade em dia?</h2><p>Chama a Contabilidade Missio Corazza no WhatsApp e veja como fica a contabilidade da sua empresa.</p><a class="btn" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">(48) 99662-7940 — Chamar agora</a></div>
+  </section>
+</main>
+<footer><div class="wrap">
+  <div class="cols">
+    <div><h4>Contabilidade Missio Corazza</h4><p>Contabilidade em Palhoça/SC.</p><p>R. José Paulo Esteves Avila, 1200, Palhoça/SC</p><p>Facebook: <strong>Contabilidade Missio Corazza</strong></p><p><a href="mailto:v.corazza41@gmail.com">v.corazza41@gmail.com</a></p></div>
+    <div><h4>Contato</h4><p>WhatsApp: <strong>(48) 99662-7940</strong></p><p>Telefone: <strong>(48) 99973-3911</strong></p></div>
+    <div><h4>Horário</h4><p>Chama no WhatsApp para confirmar o melhor horário.</p></div>
+  </div>
+  <div class="fine"><p>Página demonstrativa (prévia). Modelo de site criado para apresentação à Contabilidade Missio Corazza — ainda não é o site oficial. Endereço e telefone são os dados públicos do perfil da empresa no Google.</p></div>
+  <p style="margin-top:1.2rem"><a class="btn small" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Chamar no WhatsApp</a></p>
+</div></footer>
+<div class="sticky-wa"><a class="btn" href="https://wa.me/5548996627940?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20quero%20conversar%20sobre%20a%20contabilidade%20da%20minha%20empresa." target="_blank" rel="noopener">Chamar no WhatsApp</a></div>
+
+</body>
+</html>
